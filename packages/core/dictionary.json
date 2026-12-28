@@ -1,0 +1,1944 @@
+{
+  "version": 1,
+  "transitions": {
+    "explore": [
+      "build",
+      "reason",
+      "compare",
+      "test"
+    ],
+    "plan": [
+      "build",
+      "review",
+      "test"
+    ],
+    "implement": [
+      "test",
+      "review",
+      "debug"
+    ],
+    "verify": [
+      "test",
+      "review",
+      "docs"
+    ],
+    "release": [
+      "docs",
+      "wrap",
+      "review"
+    ],
+    "unknown": [
+      "explain",
+      "plan",
+      "reason"
+    ],
+    "failed": [
+      "debug",
+      "fix",
+      "test"
+    ],
+    "fixed": [
+      "test",
+      "review",
+      "docs"
+    ]
+  },
+  "words": [
+    {
+      "id": "build",
+      "dim": "action",
+      "label": "直接实现",
+      "aliases": [
+        "直接实现",
+        "实现",
+        "落地",
+        "写代码",
+        "编码",
+        "开发",
+        "编写代码",
+        "implement"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [
+        "readonly",
+        "nocode"
+      ],
+      "fragment": "直接实现"
+    },
+    {
+      "id": "reason",
+      "dim": "action",
+      "label": "继续论证",
+      "aliases": [
+        "继续论证",
+        "论证",
+        "讨论",
+        "评估",
+        "分析方案",
+        "推演",
+        "探讨"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "继续论证"
+    },
+    {
+      "id": "compare",
+      "dim": "action",
+      "label": "比较方案",
+      "aliases": [
+        "比较方案",
+        "比较",
+        "对比",
+        "权衡"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "比较可行方案"
+    },
+    {
+      "id": "test",
+      "dim": "action",
+      "label": "设计测试",
+      "aliases": [
+        "设计测试",
+        "测试",
+        "验证",
+        "跑测试",
+        "回归",
+        "用例"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "设计测试"
+    },
+    {
+      "id": "debug",
+      "dim": "action",
+      "label": "定位问题",
+      "aliases": [
+        "定位问题",
+        "排错",
+        "定位",
+        "排查",
+        "调试",
+        "诊断",
+        "debug"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "定位问题"
+    },
+    {
+      "id": "review",
+      "dim": "action",
+      "label": "审查代码",
+      "aliases": [
+        "审查代码",
+        "审查",
+        "评审",
+        "检查代码",
+        "review"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "审查代码"
+    },
+    {
+      "id": "fix",
+      "dim": "action",
+      "label": "修复问题",
+      "aliases": [
+        "修复问题",
+        "修复",
+        "修正",
+        "解决报错",
+        "fix"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [
+        "readonly",
+        "nocode"
+      ],
+      "fragment": "修复问题"
+    },
+    {
+      "id": "plan",
+      "dim": "action",
+      "label": "制定计划",
+      "aliases": [
+        "制定计划",
+        "规划",
+        "计划",
+        "拆解",
+        "列出步骤"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "制定计划"
+    },
+    {
+      "id": "docs",
+      "dim": "action",
+      "label": "编写文档",
+      "aliases": [
+        "编写文档",
+        "写文档",
+        "补充文档",
+        "使用说明"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "编写文档"
+    },
+    {
+      "id": "refine",
+      "dim": "action",
+      "label": "优化方案",
+      "aliases": [
+        "优化方案",
+        "优化",
+        "改进",
+        "完善"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "给出优化建议"
+    },
+    {
+      "id": "explain",
+      "dim": "action",
+      "label": "解释原理",
+      "aliases": [
+        "解释原理",
+        "解释",
+        "讲解",
+        "说明原理"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "解释工作原理"
+    },
+    {
+      "id": "wrap",
+      "dim": "action",
+      "label": "总结结论",
+      "aliases": [
+        "总结结论",
+        "总结",
+        "归纳",
+        "梳理"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "总结关键结论"
+    },
+    {
+      "id": "flow",
+      "dim": "target",
+      "label": "Flow",
+      "aliases": [
+        "Flow"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Flow"
+    },
+    {
+      "id": "plugin",
+      "dim": "target",
+      "label": "当前插件",
+      "aliases": [
+        "当前插件",
+        "插件",
+        "plugin"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "当前插件"
+    },
+    {
+      "id": "login",
+      "dim": "target",
+      "label": "登录模块",
+      "aliases": [
+        "登录模块",
+        "登录页",
+        "登录流程"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "登录模块"
+    },
+    {
+      "id": "api",
+      "dim": "target",
+      "label": "接口",
+      "aliases": [
+        "接口",
+        "API"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "接口"
+    },
+    {
+      "id": "rank",
+      "dim": "target",
+      "label": "重排模块",
+      "aliases": [
+        "重排模块",
+        "排序器"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "重排模块"
+    },
+    {
+      "id": "panel",
+      "dim": "target",
+      "label": "交互面板",
+      "aliases": [
+        "交互面板",
+        "面板"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "交互面板"
+    },
+    {
+      "id": "arch",
+      "dim": "target",
+      "label": "架构方案",
+      "aliases": [
+        "架构方案",
+        "架构",
+        "技术方案"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "架构方案"
+    },
+    {
+      "id": "code",
+      "dim": "target",
+      "label": "现有代码",
+      "aliases": [
+        "现有代码",
+        "当前代码",
+        "这段代码"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "现有代码"
+    },
+    {
+      "id": "data",
+      "dim": "target",
+      "label": "数据库",
+      "aliases": [
+        "数据库"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "数据库"
+    },
+    {
+      "id": "config",
+      "dim": "target",
+      "label": "配置文件",
+      "aliases": [
+        "配置文件"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "配置文件"
+    },
+    {
+      "id": "page",
+      "dim": "target",
+      "label": "当前页面",
+      "aliases": [
+        "当前页面",
+        "网页"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "当前页面"
+    },
+    {
+      "id": "tests",
+      "dim": "target",
+      "label": "测试套件",
+      "aliases": [
+        "测试套件",
+        "测试集"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "测试套件"
+    },
+    {
+      "id": "doc",
+      "dim": "target",
+      "label": "这份文档",
+      "aliases": [
+        "这份文档",
+        "README"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "这份文档"
+    },
+    {
+      "id": "ux",
+      "dim": "focus",
+      "label": "交互体验",
+      "aliases": [
+        "交互体验",
+        "交互",
+        "易用性"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "交互体验"
+    },
+    {
+      "id": "cost",
+      "dim": "focus",
+      "label": "成本",
+      "aliases": [
+        "成本",
+        "费用"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "成本"
+    },
+    {
+      "id": "accuracy",
+      "dim": "focus",
+      "label": "准确率",
+      "aliases": [
+        "准确率",
+        "准确性"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "准确率"
+    },
+    {
+      "id": "speed",
+      "dim": "focus",
+      "label": "性能",
+      "aliases": [
+        "性能",
+        "耗时",
+        "延迟"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "性能"
+    },
+    {
+      "id": "rerank",
+      "dim": "focus",
+      "label": "个性化重排",
+      "aliases": [
+        "个性化重排",
+        "重排",
+        "rerank"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "个性化重排"
+    },
+    {
+      "id": "privacy",
+      "dim": "focus",
+      "label": "隐私保护",
+      "aliases": [
+        "隐私保护",
+        "隐私",
+        "数据隔离"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "隐私保护"
+    },
+    {
+      "id": "edges",
+      "dim": "focus",
+      "label": "边界情况",
+      "aliases": [
+        "边界情况",
+        "边界",
+        "极端情况"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "边界情况"
+    },
+    {
+      "id": "compat",
+      "dim": "focus",
+      "label": "兼容性",
+      "aliases": [
+        "兼容性",
+        "兼容"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "兼容性"
+    },
+    {
+      "id": "stability",
+      "dim": "focus",
+      "label": "稳定性",
+      "aliases": [
+        "稳定性",
+        "可靠性"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "稳定性"
+    },
+    {
+      "id": "maintain",
+      "dim": "focus",
+      "label": "可维护性",
+      "aliases": [
+        "可维护性"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "可维护性"
+    },
+    {
+      "id": "risks",
+      "dim": "focus",
+      "label": "风险",
+      "aliases": [
+        "风险"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "风险"
+    },
+    {
+      "id": "access",
+      "dim": "focus",
+      "label": "可访问性",
+      "aliases": [
+        "可访问性",
+        "无障碍"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "可访问性"
+    },
+    {
+      "id": "resources",
+      "dim": "focus",
+      "label": "资源占用",
+      "aliases": [
+        "资源占用",
+        "内存占用"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "资源占用"
+    },
+    {
+      "id": "failures",
+      "dim": "focus",
+      "label": "失败路径",
+      "aliases": [
+        "失败路径",
+        "异常路径"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "失败路径"
+    },
+    {
+      "id": "scope",
+      "dim": "focus",
+      "label": "影响范围",
+      "aliases": [
+        "影响范围"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "影响范围"
+    },
+    {
+      "id": "security",
+      "dim": "focus",
+      "label": "安全性",
+      "aliases": [
+        "安全性"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "安全性"
+    },
+    {
+      "id": "clarity",
+      "dim": "focus",
+      "label": "可读性",
+      "aliases": [
+        "可读性"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "可读性"
+    },
+    {
+      "id": "dsh",
+      "dim": "platform",
+      "label": "DSH",
+      "aliases": [
+        "DSH"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "DSH"
+    },
+    {
+      "id": "codex",
+      "dim": "platform",
+      "label": "Codex",
+      "aliases": [
+        "Codex"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Codex"
+    },
+    {
+      "id": "win",
+      "dim": "platform",
+      "label": "Windows",
+      "aliases": [
+        "Windows"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Windows"
+    },
+    {
+      "id": "linux",
+      "dim": "platform",
+      "label": "Linux",
+      "aliases": [
+        "Linux"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Linux"
+    },
+    {
+      "id": "mac",
+      "dim": "platform",
+      "label": "macOS",
+      "aliases": [
+        "macOS"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "macOS"
+    },
+    {
+      "id": "web",
+      "dim": "platform",
+      "label": "Web",
+      "aliases": [
+        "Web",
+        "浏览器"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Web"
+    },
+    {
+      "id": "sqlite",
+      "dim": "method",
+      "label": "SQLite",
+      "aliases": [
+        "SQLite"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "SQLite"
+    },
+    {
+      "id": "rules",
+      "dim": "method",
+      "label": "本地规则",
+      "aliases": [
+        "本地规则",
+        "规则模型",
+        "规则库"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "本地规则"
+    },
+    {
+      "id": "ts",
+      "dim": "method",
+      "label": "TypeScript",
+      "aliases": [
+        "TypeScript"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "TypeScript"
+    },
+    {
+      "id": "python",
+      "dim": "method",
+      "label": "Python",
+      "aliases": [
+        "Python"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Python"
+    },
+    {
+      "id": "react",
+      "dim": "method",
+      "label": "React",
+      "aliases": [
+        "React"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "React"
+    },
+    {
+      "id": "vitest",
+      "dim": "method",
+      "label": "Vitest",
+      "aliases": [
+        "Vitest"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Vitest"
+    },
+    {
+      "id": "pw",
+      "dim": "method",
+      "label": "Playwright",
+      "aliases": [
+        "Playwright"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "Playwright"
+    },
+    {
+      "id": "history",
+      "dim": "method",
+      "label": "历史召回",
+      "aliases": [
+        "历史召回"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "历史召回"
+    },
+    {
+      "id": "replay",
+      "dim": "method",
+      "label": "离线回放",
+      "aliases": [
+        "离线回放"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "离线回放"
+    },
+    {
+      "id": "ab",
+      "dim": "method",
+      "label": "对照实验",
+      "aliases": [
+        "对照实验",
+        "A/B"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "对照实验"
+    },
+    {
+      "id": "step",
+      "dim": "method",
+      "label": "分步验证",
+      "aliases": [
+        "分步验证"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "分步验证"
+    },
+    {
+      "id": "examples",
+      "dim": "method",
+      "label": "实例分析",
+      "aliases": [
+        "实例分析",
+        "举例"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "实例分析"
+    },
+    {
+      "id": "trace",
+      "dim": "method",
+      "label": "日志分析",
+      "aliases": [
+        "日志分析"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "日志分析"
+    },
+    {
+      "id": "benchmark",
+      "dim": "method",
+      "label": "基准测试",
+      "aliases": [
+        "基准测试"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "基准测试"
+    },
+    {
+      "id": "unit",
+      "dim": "method",
+      "label": "单元测试",
+      "aliases": [
+        "单元测试"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "单元测试"
+    },
+    {
+      "id": "integration",
+      "dim": "method",
+      "label": "集成测试",
+      "aliases": [
+        "集成测试"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "集成测试"
+    },
+    {
+      "id": "planout",
+      "dim": "deliverable",
+      "label": "方案",
+      "aliases": [
+        "方案",
+        "设计稿"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "方案"
+    },
+    {
+      "id": "patch",
+      "dim": "deliverable",
+      "label": "代码补丁",
+      "aliases": [
+        "代码补丁",
+        "补丁",
+        "patch"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [
+        "nocode",
+        "readonly",
+        "reason",
+        "compare"
+      ],
+      "fragment": "代码补丁"
+    },
+    {
+      "id": "report",
+      "dim": "deliverable",
+      "label": "测试报告",
+      "aliases": [
+        "测试报告"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "测试报告"
+    },
+    {
+      "id": "cases",
+      "dim": "deliverable",
+      "label": "测试用例",
+      "aliases": [
+        "测试用例"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "测试用例"
+    },
+    {
+      "id": "demo",
+      "dim": "deliverable",
+      "label": "演示",
+      "aliases": [
+        "演示",
+        "demo"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [
+        "readonly"
+      ],
+      "fragment": "演示"
+    },
+    {
+      "id": "list",
+      "dim": "deliverable",
+      "label": "检查清单",
+      "aliases": [
+        "检查清单",
+        "清单"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "检查清单"
+    },
+    {
+      "id": "table",
+      "dim": "deliverable",
+      "label": "对比表",
+      "aliases": [
+        "对比表",
+        "表格"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "对比表"
+    },
+    {
+      "id": "steps",
+      "dim": "deliverable",
+      "label": "执行步骤",
+      "aliases": [
+        "执行步骤",
+        "操作步骤"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "执行步骤"
+    },
+    {
+      "id": "summary",
+      "dim": "deliverable",
+      "label": "结论摘要",
+      "aliases": [
+        "结论摘要",
+        "摘要",
+        "结论"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "结论摘要"
+    },
+    {
+      "id": "diagram",
+      "dim": "deliverable",
+      "label": "流程图",
+      "aliases": [
+        "流程图"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "流程图"
+    },
+    {
+      "id": "sample",
+      "dim": "deliverable",
+      "label": "示例",
+      "aliases": [
+        "示例",
+        "例子"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "示例"
+    },
+    {
+      "id": "diff",
+      "dim": "deliverable",
+      "label": "差异说明",
+      "aliases": [
+        "差异说明",
+        "变更说明"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "差异说明"
+    },
+    {
+      "id": "local",
+      "dim": "constraints",
+      "label": "仅本地",
+      "aliases": [
+        "仅本地",
+        "本地运行",
+        "不联网",
+        "离线运行",
+        "不要联网"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "仅本地"
+    },
+    {
+      "id": "readonly",
+      "dim": "constraints",
+      "label": "不改文件",
+      "aliases": [
+        "不改文件",
+        "不要修改文件",
+        "只读",
+        "不修改文件"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "不改文件"
+    },
+    {
+      "id": "nocode",
+      "dim": "constraints",
+      "label": "先不要写代码",
+      "aliases": [
+        "先不要写代码",
+        "不要写代码",
+        "不写代码",
+        "只讨论",
+        "不要实现",
+        "不实现",
+        "仅讨论"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "先不要写代码"
+    },
+    {
+      "id": "keep",
+      "dim": "constraints",
+      "label": "保持接口",
+      "aliases": [
+        "保持接口",
+        "不改接口",
+        "接口不变"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "保持接口"
+    },
+    {
+      "id": "small",
+      "dim": "constraints",
+      "label": "最小改动",
+      "aliases": [
+        "最小改动",
+        "最小修改"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "最小改动"
+    },
+    {
+      "id": "nodeps",
+      "dim": "constraints",
+      "label": "不新增依赖",
+      "aliases": [
+        "不新增依赖",
+        "不加依赖"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "不新增依赖"
+    },
+    {
+      "id": "short",
+      "dim": "constraints",
+      "label": "简明扼要",
+      "aliases": [
+        "简明扼要",
+        "简要",
+        "简洁"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "简明扼要"
+    },
+    {
+      "id": "evidence",
+      "dim": "constraints",
+      "label": "附验证依据",
+      "aliases": [
+        "附验证依据",
+        "验证依据",
+        "提供证据"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "附验证依据"
+    },
+    {
+      "id": "rollback",
+      "dim": "constraints",
+      "label": "可回滚",
+      "aliases": [
+        "可回滚",
+        "可撤销"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "可回滚"
+    },
+    {
+      "id": "noexec",
+      "dim": "constraints",
+      "label": "不执行命令",
+      "aliases": [
+        "不执行命令",
+        "不要执行命令"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "不执行命令"
+    },
+    {
+      "id": "confirm",
+      "dim": "constraints",
+      "label": "先确认再执行",
+      "aliases": [
+        "先确认再执行",
+        "先征求同意"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "先确认再执行"
+    },
+    {
+      "id": "isolated",
+      "dim": "constraints",
+      "label": "隔离数据",
+      "aliases": [
+        "隔离数据",
+        "分开存储"
+      ],
+      "negative": [
+        "不要",
+        "不需要",
+        "禁止",
+        "别",
+        "无需",
+        "不做",
+        "不"
+      ],
+      "requires": [],
+      "excludes": [],
+      "fragment": "隔离数据"
+    }
+  ]
+}

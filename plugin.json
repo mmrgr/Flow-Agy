@@ -1,0 +1,14 @@
+{
+  "name": "flow-antigravity",
+  "displayName": "Flow",
+  "version": "2.2.0",
+  "description": "4D Lego keyword & follow-up suggestion engine for Antigravity conversations (MCP App side pane + lifecycle hooks + local SQLite learning).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the Flow side pane",
+    "Refresh Flow follow-up suggestions and 4D Lego keywords",
+    "Analyze my current conversation and update Flow suggestions"
+  ],
+  "license": "MIT-NC",
+  "keywords": ["antigravity", "flow", "mcp", "mcp-app", "keywords", "suggestions"]
+}

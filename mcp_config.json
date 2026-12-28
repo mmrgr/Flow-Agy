@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "flow": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/mcp-server.js"
+      ],
+      "env": {
+        "FLOW_DATA": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}
